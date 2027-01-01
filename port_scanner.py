@@ -1,10 +1,3 @@
-#!/usr/bin/env python3
-"""Custom TCP port scanner for authorized subnet security auditing.
-
-Implements target resolution (-H/-t), minimum target count validation,
-multi-port range checking, and structured audit logging (-L).
-"""
-
 from datetime import datetime
 import optparse
 import os
