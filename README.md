@@ -1,8 +1,6 @@
 # Python TCP Port Scanner
 
-A custom Python TCP connect port scanner developed for **U19986 – Digital Forensics & Ethical Hacking (Assessment 1, Task 3)** at Canterbury Christ Church University (Saegis Campus).
-
-It supports scanning single hosts or batch target files, multi-port evaluation, strict input validation, target-attributed error logging, and dynamic log file sectioning.
+A custom Python TCP connect port scanner developed for an Assignment of my University.
 
 ---
 
